@@ -1,0 +1,20 @@
+{
+  "model": "llama3.1:8b",
+  "currency": "₹",
+  "buyer": {
+    "persona": "polite, value-seeking",
+    "max_budget": 1000,
+    "start_offer": 800,
+    "concession_rate": 0.25
+  },
+  "seller": {
+    "persona": "firm but fair",
+    "min_price": 900,
+    "start_price": 1200,
+    "concession_rate": 0.20
+  },
+  "deal": {
+    "accept_gap": 25,
+    "max_rounds": 8
+  }
+}
